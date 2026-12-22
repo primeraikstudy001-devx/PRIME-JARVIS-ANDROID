@@ -1,10 +1,10 @@
-<img src="assets/prime-jarvis-logo.png" width="100" alt="PRIME JARVIS Logo">
+"PRIME JARVIS" (assets/prime-jarvis-logo.png)
 
 PRIME JARVIS
 
 Intelligence. Automation. Control.
 
-PRIME JARVIS is a personal AI assistant project focused on voice interaction, intelligent assistance, and Android automation.
+A personal AI assistant project focused on voice interaction, intelligent assistance, and Android automation.
 
 "Platform" (https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
 "Release" (https://img.shields.io/badge/Release-v3.1-blue)
@@ -15,26 +15,24 @@ PRIME JARVIS is a personal AI assistant project focused on voice interaction, in
 
 About
 
-PRIME JARVIS is designed to bring a futuristic personal assistant experience to Android.
-
-The project aims to combine AI-powered conversations, voice interaction, and convenient device automation in one unified experience.
+PRIME JARVIS aims to bring a futuristic personal assistant experience to Android, combining AI-powered conversations, voice interaction, and convenient device automation.
 
 Current Release
 
 Version: v3.1
 
-Release: Initial published baseline.
+Status: Published
 
 "Download PRIME JARVIS v3.1" (../../releases/tag/v3.1)
 
 Project Highlights
 
-- Personal AI assistant experience.
-- Voice-based interaction.
-- Android-focused development.
-- AI provider integration.
-- Automation-focused architecture.
-- Futuristic assistant interface.
+- Personal AI assistant experience
+- Voice-based interaction
+- Android-focused development
+- AI provider integration
+- Automation-focused architecture
+- Futuristic assistant interface
 
 Feature availability depends on the current implementation.
 
@@ -42,16 +40,16 @@ Development Roadmap
 
 v3.1 — Published Baseline
 
-- Existing APK release.
-- Initial published GitHub release.
+- Existing APK release
+- Initial GitHub release
 
 v3.2 — Master Upgrade (Planned)
 
-- User interface improvements.
-- Voice interaction improvements.
-- AI provider reliability improvements.
-- Automation enhancements.
-- Bug fixes and performance improvements.
+- User interface improvements
+- Voice interaction improvements
+- AI provider reliability improvements
+- Automation enhancements
+- Bug fixes and performance improvements
 
 Repository Structure
 
