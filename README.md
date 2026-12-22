@@ -83,17 +83,15 @@ Security and user privacy are important parts of the PRIME JARVIS development pr
 - Understand which external services are used.
 - Avoid sharing personal information through public issues.
 
-Project Structure
+Repository Contents
 
-PRIME-JARVIS-ANDROID/
-│
-├── assets/
-│   └── prime-jarvis-logo.png
-│
-├── CHANGELOG.md
-│
-└── README.md
+The repository currently includes:
 
+- "assets/" — Project branding and visual assets.
+- "README.md" — Project documentation.
+- "CHANGELOG.md" — Version history and development updates.
+
+Additional files and directories may be included as development progresses.
 This describes the currently documented repository structure, not necessarily the complete application source tree.
 
 Contributing
